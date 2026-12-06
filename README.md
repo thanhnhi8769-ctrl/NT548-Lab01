@@ -26,4 +26,11 @@ aws cloudformation delete-stack --stack-name lab01
 ```
 
 ## Test cases
-Xem bang test case trong bao cao (SSH Public, SSH Private qua Public, ping/curl Internet, ...).
+| Test | Lệnh | Kết quả |
+|---|---|---|
+| SSH vào Public EC2 | ssh -i key.pem ec2-user@<public_ip> | Thành công |
+| Public EC2 ra Internet | curl https://checkip.amazonaws.com | Ra IP public của Public EC2 |
+| SSH Public sang Private | ssh ec2-user@<private_ip> | Thành công |
+| Private EC2 ra Internet | curl https://checkip.amazonaws.com | Ra Elastic IP của NAT |
+| SSH thẳng vào Private từ ngoài | ssh ec2-user@<private_ip> | Timeout |
+| SSH từ IP không cho phép | ssh ... | Timeout |
