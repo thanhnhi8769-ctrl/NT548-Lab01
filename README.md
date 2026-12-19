@@ -6,7 +6,6 @@ Dự án dùng **Terraform** (viết dạng module) và **CloudFormation** để
 
 ## 1. Kiến trúc
 
-![Kiến trúc hệ thống](architecture.png)
 
 | Thành phần | Chi tiết |
 |---|---|
